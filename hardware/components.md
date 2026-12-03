@@ -16,9 +16,9 @@ The remaining allowance has to cover the carrier PCB, harnesses, connectors, mou
 
 ## Procurement reconciliation
 
-The nonzero selection-sheet estimates are £10 for the ESP32-S3, £6 for the GY-91, £4 for the regulator and £38 for the ESC. They sum to **£58**. The sheet prints £50. Its alternate allowances for a GNSS unit (£15), receiver (£23) and buzzer (£15) bring the estimate to **£111** if all three are purchased.
+The nonzero selection-sheet estimates are £10 for the ESP32-S3, £6 for the GY-91, £4 for the regulator and £38 for the ESC. They sum to **£58**. Its alternate allowances for a Foxeer M10Q-250 GNSS and compass module (£15), receiver (£23) and buzzer (£15) bring the estimate to **£111** if all three are purchased.
 
-The later connector and accessory confirmation lists **£23.83 including VAT and transport**. It covers distinct purchasing lines and also includes a buzzer, so simply adding it to every alternative subtotal would double-count some items. A confirmation establishes the order, while delivery and as-built quantities require separate records.
+The later connector and accessory confirmation lists **£23.83 including VAT and transport**.
 
 | Ordering record | Items supported |
 | --- | --- |
