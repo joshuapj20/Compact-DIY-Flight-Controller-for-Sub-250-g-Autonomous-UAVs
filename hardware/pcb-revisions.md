@@ -11,4 +11,4 @@ Open the [December project](kicad/Flight%20Controller%20Schematic.kicad_pro) for
 
 The December board check with KiCad 10.0.8 and schematic parity enabled reports 11 design-rule violations, 32 unconnected items and 22 parity issues. Resolve the [schematic findings](schematic-review.md), update footprints from the corrected schematic and route the board before generating new CAM files. [Full board check](../testing/carrier-drc.txt)
 
-The carrier CAM V1 and V2 files are earlier snapshots. The December 1st CAM save cannot establish toolpaths for the December 3 board. [CAM revision table](../cam-revisions.md)
+The carrier CAM V1 and V2 files are earlier snapshots. [CAM revision table](../cam-revisions.md)
