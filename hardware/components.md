@@ -1,6 +1,6 @@
 # Components, mass and purchasing
 
-The [component register](bom.csv) follows the November selection sheet, with corrections where the December schematic or a supplier specification identifies a later choice. Costs are historical estimates in GBP. A zero means the sheet assumed department stock. An empty field means the document supplies no price.
+The [component register](bom.csv) follows the November selection sheet, with corrections where the December schematic or a supplier specification identifies a better choice. Costs are historical estimates in GBP. A zero means the sheet assumed department stock. An empty field means the document supplies no price.
 
 ## Mass budget
 
