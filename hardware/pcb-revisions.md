@@ -9,6 +9,6 @@ Dimensions come from the rectangle on Edge.Cuts, measured on the outline centrel
 
 Open the [December project](kicad/Flight%20Controller%20Schematic.kicad_pro) for the schematic and board together, or view the [layout PDF](kicad/carrier-layout.pdf). The package includes the DroneParts and GY-91 symbols and the custom GY-91 footprint. The project library tables use relative paths. The source archive references external Motors and Espressif libraries; the schematic includes embedded symbol definitions for inspection. Footprint editing may also require the Espressif footprint library.
 
-The December board check with KiCad 10.0.8 and schematic parity enabled reports 11 design-rule violations, 32 unconnected items and 22 parity issues. This revision records placement; it is not a fabrication release. Resolve the [schematic findings](schematic-review.md), update footprints from the corrected schematic and route the board before generating new CAM files. [Full board check](../testing/carrier-drc.txt)
+The December board check with KiCad 10.0.8 and schematic parity enabled reports 11 design-rule violations, 32 unconnected items and 22 parity issues. Resolve the [schematic findings](schematic-review.md), update footprints from the corrected schematic and route the board before generating new CAM files. [Full board check](../testing/carrier-drc.txt)
 
-The carrier CAM V1 and V2 files are earlier snapshots. The December 1 CAM save cannot establish toolpaths for the December 3 board. [CAM revision table](../cam-revisions.md)
+The carrier CAM V1 and V2 files are earlier snapshots. The December 1st CAM save cannot establish toolpaths for the December 3 board. [CAM revision table](../cam-revisions.md)
