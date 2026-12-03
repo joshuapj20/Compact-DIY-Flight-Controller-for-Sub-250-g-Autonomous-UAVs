@@ -2,18 +2,18 @@
 
 ## From a Linux carrier to a microcontroller
 
-The brief proposed shrinking the original EDUCOPTER avionics around a Raspberry Pi Compute Module 5. Early work therefore concentrated on Ubuntu, ArduPilot’s Linux hardware abstraction layer and cross-compilation. A November comparison moved the design towards a Waveshare ESP32-S3 board on headers. This lets a locally milled carrier use replaceable modules and avoids soldering a bare radio module. It also removes the Linux runtime that the original design depended on.
+The brief proposed shrinking the original EDUCOPTER avionics around a Raspberry Pi Compute Module 5. Early work therefore concentrated on Ubuntu, ArduPilot’s Linux hardware abstraction layer and cross-compilation. A November comparison moved the design towards a Waveshare ESP32-S3 board on headers.This removes the Linux runtime that the original design (George Kemkers) depended on.
 
-The early comparison mixed chip, module and full-board dimensions and power figures. Its power ratio cannot be carried into the results. The comparison that matters is measured avionics input power with the same sensor and radio workload, alongside carrier mass, usable internal memory and loop timing. A UK or European purchasing route is recorded separately from manufacturing origin.
+A UK or European purchasing route is recorded separately from manufacturing origin.
 
 ## Hardware decisions
 
 | Decision | Reason and consequence |
 | --- | --- |
 | GY-91 combined sensor board | One breakout carries an MPU-9250 and BMP280. Its actual pinout, footprint and firmware bus support have to agree. |
-| On-carrier regulation and voltage sensing | The November LiPo research motivated monitoring pack voltage. The regulator supplies avionics, while the ESC takes motor power from the battery branch. A filtered divider provides a candidate measurement circuit. The December schematic still needs corrections. |
-| Purchased four-in-one motor controller | Consolidates four brushless motor controllers into one assembly. The HAKRC 15 A board was an early choice. The later sheet selects a Flywoo 45 A UK purchasing route. Confirm the revision and harness against the delivered part. |
-| Double-sided milling and a practice circuit | KiCad replaced the early EasyEDA proposal. The November logbook records a two-resistor exercise. The later practice-board source uses an AD620 and four resistors. Both support development of the milling process. |
+| On-carrier regulation and voltage sensing | The November LiPo research motivated monitoring pack voltage. The regulator supplies avionics, while the ESC takes motor power straight from the battery without regulation. A filtered (RC) divider provides a measurement circuit using an ADC pin on the ESP32 |
+| Purchased four-in-one motor controller | Consolidates four brushless motor controllers into one assembly. The HAKRC 15 A board was an early choice. The later sheet selects a Flywoo 45 A UK purchasing route. |
+| Double-sided milling and a practice circuit | KiCad replaced the early EasyEDA proposal. The November logbook records a two-resistor test PCB milling exercise on MDF board. The later practice-board source uses an AD620 and four resistors. Both support development of the milling process. |
 
 ## References and how they were used
 
