@@ -8,8 +8,8 @@ The [component register](bom.csv) follows the November selection sheet, with cor
 | --- | ---: | --- |
 | Electronics | 42.7 | Printed 41.6 g subtotal, with the HAKRC allowance of 5.3 g replaced by the Flywoo listing of 6.4 g |
 | Four motors and propellers | 44 | Combined estimate in the component sheet |
-| 4S, 450 mAh battery | 50 | Planning assumption |
-| Airframe | 30 | Planning assumption |
+| 4S, 450 mAh battery | 50 | Estimate |
+| Airframe | 30 | Estimate |
 | **Accounted for** | **166.7** | **83.3 g remains to the 250 g boundary** |
 
 The remaining allowance has to cover the carrier PCB, harnesses, connectors, mounting hardware, solder, indicators and other omitted items. Some module masses are upper estimates. Weigh the assembled aircraft with its actual battery to establish the result. [Flywoo G45M product specification](https://yourfpv.co.uk/product/flywoo-goku-g45m-32bit-128k-2-6s-45a-esc-20x20/)
