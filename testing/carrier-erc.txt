@@ -1,0 +1,173 @@
+ERC report (2026-12-03T18:17:46, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(109.22 mm, 127.00 mm): Symbol M1 Pin 3 [GND, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 63.50 mm): Symbol U1 Hidden pin 1 [3V3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 113.03 mm): Symbol U1 Pin 14 [GPIO37, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 115.57 mm): Symbol U1 Pin 15 [GPIO38, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 118.11 mm): Symbol U1 Pin 16 [GPIO45, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 125.73 mm): Symbol U1 Pin 19 [GPIO48, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 128.27 mm): Symbol U1 Pin 20 [GPIO20/USB_D+, Bidirectional, Line]
+[duplicate_pins]: Pin 21 on symbol 'U1' is connected to different nets: Net-(U1-GPIO19{slash}USB_D-) and Net-(J1-5V)
+    ; error
+    @(110.49 mm, 130.81 mm): Symbol U1 Pin 21 [GPIO19/USB_D-, Bidirectional, Line]
+    @(134.62 mm, 54.61 mm): Symbol U1 Pin 21 [5V, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 130.81 mm): Symbol U1 Pin 21 [GPIO19/USB_D-, Bidirectional, Line]
+[duplicate_pins]: Pin 23 on symbol 'U1' is connected to different nets: Net-(J1-GND) and unconnected-(U1-GPIO36-Pad23)
+    ; error
+    @(135.89 mm, 146.05 mm): Symbol U1 Hidden pin 23 [GND, Passive, Line]
+    @(161.29 mm, 125.73 mm): Symbol U1 Pin 23 [GPIO36, Bidirectional, Line]
+[duplicate_pins]: Pin 24 on symbol 'U1' is connected to different nets: Net-(J1-GND) and Net-(U1-GPIO35)
+    ; error
+    @(135.89 mm, 146.05 mm): Symbol U1 Hidden pin 24 [GND, Passive, Line]
+    @(161.29 mm, 123.19 mm): Symbol U1 Pin 24 [GPIO35, Bidirectional, Line]
+[duplicate_pins]: Pin 31 on symbol 'U1' is connected to different nets: unconnected-(U1-GPIO0-Pad31) and Net-(U1-GPIO11{slash}ADC2_CH0)
+    ; error
+    @(161.29 mm, 77.47 mm): Symbol U1 Pin 31 [GPIO0, Bidirectional, Line]
+    @(161.29 mm, 105.41 mm): Symbol U1 Pin 31 [GPIO11/ADC2_CH0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 92.71 mm): Symbol U1 Pin 36 [GPIO6/ADC1_CH5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 95.25 mm): Symbol U1 Pin 35 [GPIO7/ADC1_CH6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 100.33 mm): Symbol U1 Pin 33 [GPIO9/ADC1_CH8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 102.87 mm): Symbol U1 Pin 32 [GPIO10/ADC1_CH9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 105.41 mm): Symbol U1 Pin 31 [GPIO11/ADC2_CH0, Bidirectional, Line]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(76.20 mm, 158.75 mm): Vertical Wire, length 17.78 mm
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(85.09 mm, 24.13 mm): Symbol R1 Pin 1 [Passive, Line]
+    @(224.79 mm, 26.67 mm): No Connect
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_THT'
+    ; warning
+    @(85.09 mm, 27.94 mm): Symbol R1 [R]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(85.09 mm, 27.94 mm): Symbol R1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_THT'
+    ; warning
+    @(85.09 mm, 41.91 mm): Symbol R2 [R]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(85.09 mm, 41.91 mm): Symbol R2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    ; warning
+    @(97.79 mm, 74.93 mm): Symbol J1 [Receiver_RadioMaster_RP1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(99.06 mm, 83.82 mm): Symbol D? [LED]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(100.33 mm, 88.90 mm): Symbol D? [LED]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_THT'
+    ; warning
+    @(101.60 mm, 44.45 mm): Symbol C1 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(101.60 mm, 44.45 mm): Symbol C1 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_AMASS'
+    ; warning
+    @(104.14 mm, 30.48 mm): Symbol J3 [Conn_01x02]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Connector_Generic'
+    ; warning
+    @(104.14 mm, 30.48 mm): Symbol J3 [Conn_01x02]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Converter_DCDC'
+    ; warning
+    @(120.65 mm, 27.94 mm): Symbol U2 [R-78E5.0-1.0]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Converter_DCDC'
+    ; warning
+    @(120.65 mm, 27.94 mm): Symbol U2 [R-78E5.0-1.0]
+[footprint_link_issues]: The current configuration does not include the footprint library 'PCM_Espressif'
+    ; warning
+    @(135.89 mm, 100.33 mm): Symbol U1 [ESP32-S3-DevKitC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Espressif'
+    ; warning
+    @(135.89 mm, 100.33 mm): Symbol U1 [ESP32-S3-DevKitC]
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(161.29 mm, 59.69 mm): Symbol U1 Pin 43 [GPIO43/U0TXD, Bidirectional, Line]
+    @(161.29 mm, 59.69 mm): No Connect
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(161.29 mm, 62.23 mm): Symbol U1 Pin 42 [GPIO44/U0RXD, Bidirectional, Line]
+    @(161.29 mm, 62.23 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(161.29 mm, 67.31 mm): No Connect
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(161.29 mm, 69.85 mm): No Connect
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(161.29 mm, 76.20 mm): Vertical Wire, length 1.27 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(161.29 mm, 81.28 mm): Vertical Wire, length 1.27 mm
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(161.29 mm, 110.49 mm): Symbol U1 Pin 29 [GPIO13/ADC2_CH2, Bidirectional, Line]
+    @(161.29 mm, 110.49 mm): No Connect
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'
+    ; warning
+    @(172.72 mm, 49.53 mm): Symbol BZ1 [Buzzer]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(172.72 mm, 49.53 mm): Symbol BZ1 [Buzzer]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(134.62 mm, 34.29 mm): Horizontal Wire, length 44.45 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    ; warning
+    @(179.07 mm, 105.41 mm): Symbol J5 [Foxeer_M10Q250_Connector]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(234.95 mm, 7.62 mm): Symbol U3 [HAKRC_15A_4IN1]
+[lib_symbol_mismatch]: Symbol 'HAKRC_15A_4IN1' doesn't match copy in library 'DroneParts'
+    ; warning
+    @(234.95 mm, 7.62 mm): Symbol U3 [HAKRC_15A_4IN1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Motors'
+    ; warning
+    @(278.13 mm, 21.59 mm): Symbol M4 [Motor_BLDC_3Phase]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Motors'
+    ; warning
+    @(278.13 mm, 34.29 mm): Symbol M3 [Motor_BLDC_3Phase]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Motors'
+    ; warning
+    @(278.13 mm, 46.99 mm): Symbol M5 [Motor_BLDC_3Phase]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Motors'
+    ; warning
+    @(278.13 mm, 59.69 mm): Symbol M2 [Motor_BLDC_3Phase]
+
+ ** ERC messages: 51  Errors 17  Warnings 34
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

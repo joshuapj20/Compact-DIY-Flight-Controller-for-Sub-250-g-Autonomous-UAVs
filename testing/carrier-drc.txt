@@ -1,0 +1,245 @@
+** Drc report for Flight Controller Schematic.kicad_pcb **
+** Created on 2026-12-03T18:17:47 **
+** Report includes: Errors, Warnings **
+
+** Found 11 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    Local override; warning
+    @(73.0000 mm, 145.0000 mm): Footprint J5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_THT'
+    Local override; warning
+    @(91.1900 mm, 158.9500 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_THT'
+    Local override; warning
+    @(91.1900 mm, 163.0000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'PCM_Espressif'
+    Local override; warning
+    @(81.5600 mm, 92.7581 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(112.3500 mm, 147.6100 mm): Footprint BZ1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_AMASS'
+    Local override; warning
+    @(112.0000 mm, 87.0000 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Converter_DCDC'
+    Local override; warning
+    @(110.7925 mm, 130.5525 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    Local override; warning
+    @(73.0000 mm, 130.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_THT'
+    Local override; warning
+    @(81.5000 mm, 160.0000 mm): Footprint C1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(91.7300 mm, 160.3200 mm): Segment of R1 on F.Silkscreen
+    @(95.0000 mm, 160.6300 mm): Reference field of R2
+
+** Found 32 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.5000 mm, 147.0000 mm): Pad 1 [Net-(J1-5V)] of J5 on F.Cu
+    @(81.5563 mm, 143.5554 mm): PTH pad 21 [Net-(J1-5V)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5563 mm, 143.5554 mm): PTH pad 21 [Net-(J1-5V)] of U1
+    @(75.5000 mm, 132.0000 mm): Pad 1 [Net-(J1-5V)] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5563 mm, 143.5554 mm): PTH pad 21 [Net-(J1-5V)] of U1
+    @(110.7925 mm, 135.6325 mm): PTH pad 3 [Net-(J1-5V)] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.5000 mm, 147.0000 mm): Pad 2 [Net-(J3-Pin_1)] of J5 on F.Cu
+    @(110.7925 mm, 133.0925 mm): PTH pad 2 [Net-(J3-Pin_1)] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.7925 mm, 133.0925 mm): PTH pad 2 [Net-(J3-Pin_1)] of U2
+    @(112.0000 mm, 87.0000 mm): PTH pad 1 [Net-(J3-Pin_1)] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.5000 mm, 147.0000 mm): Pad 3 [Net-(J5-TX)] of J5 on F.Cu
+    @(104.4200 mm, 128.3181 mm): PTH pad 30 [Net-(J5-TX)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.5000 mm, 147.0000 mm): Pad 4 [unconnected-(J5-RX-Pad4)] of J5 on F.Cu
+    @(104.4200 mm, 130.8581 mm): PTH pad 29 [unconnected-(J5-RX-Pad4)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(71.5000 mm, 147.0000 mm): Pad 5 [Net-(J5-SDA)] of J5 on F.Cu
+    @(104.4200 mm, 133.3981 mm): PTH pad 28 [Net-(J5-SDA)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.5000 mm, 147.0000 mm): Pad 6 [Net-(J5-SCL)] of J5 on F.Cu
+    @(104.4200 mm, 135.9381 mm): PTH pad 27 [Net-(J5-SCL)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.1900 mm, 158.9500 mm): PTH pad 1 [unconnected-(J3-Pin_2-Pad2)] of R1
+    @(110.7925 mm, 130.5525 mm): PTH pad 1 [unconnected-(J3-Pin_2-Pad2)] of U2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.7925 mm, 130.5525 mm): PTH pad 1 [unconnected-(J3-Pin_2-Pad2)] of U2
+    @(75.0000 mm, 111.6200 mm): PTH pad 5 [unconnected-(J3-Pin_2-Pad2)] of U3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.7925 mm, 130.5525 mm): PTH pad 1 [unconnected-(J3-Pin_2-Pad2)] of U2
+    @(117.0000 mm, 87.0000 mm): PTH pad 2 [unconnected-(J3-Pin_2-Pad2)] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5000 mm, 160.0000 mm): PTH pad 1 [Net-(C1-Pad1)] of C1
+    @(91.1900 mm, 163.0000 mm): PTH pad 1 [Net-(C1-Pad1)] of R2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.1900 mm, 163.0000 mm): PTH pad 1 [Net-(C1-Pad1)] of R2
+    @(98.8100 mm, 158.9500 mm): PTH pad 2 [Net-(C1-Pad1)] of R1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 101.4600 mm): PTH pad 1 [Net-(U1-GPIO5/ADC1_CH4)] of U3
+    @(104.4200 mm, 110.5381 mm): PTH pad 37 [Net-(U1-GPIO5/ADC1_CH4)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 104.0000 mm): PTH pad 2 [Net-(U1-GPIO4/ADC1_CH3)] of U3
+    @(104.4200 mm, 107.9981 mm): PTH pad 38 [Net-(U1-GPIO4/ADC1_CH3)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 109.0800 mm): PTH pad 4 [Net-(U1-GPIO21)] of U3
+    @(104.4200 mm, 141.0181 mm): PTH pad 25 [Net-(U1-GPIO21)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.0000 mm, 160.0000 mm): PTH pad 2 [Net-(M1-VIN)] of C1
+    @(98.8100 mm, 163.0000 mm): PTH pad 2 [Net-(M1-VIN)] of R2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.8100 mm, 163.0000 mm): PTH pad 2 [Net-(M1-VIN)] of R2
+    @(104.4200 mm, 138.4781 mm): PTH pad 26 [Net-(M1-VIN)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4200 mm, 138.4781 mm): PTH pad 26 [Net-(M1-VIN)] of U1
+    @(108.7750 mm, 104.3800 mm): PTH pad 1 [Net-(M1-VIN)] of M1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.7750 mm, 104.3800 mm): PTH pad 1 [Net-(M1-VIN)] of M1
+    @(81.5600 mm, 95.2981 mm): PTH pad 2 [Net-(M1-VIN)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.5000 mm, 132.0000 mm): Pad 2 [Net-(J1-GND)] of J1 on F.Cu
+    @(81.5563 mm, 146.0954 mm): PTH pad 22 [Net-(J1-GND)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5563 mm, 146.0954 mm): PTH pad 22 [Net-(J1-GND)] of U1
+    @(104.4200 mm, 146.0981 mm): PTH pad 23 [Net-(J1-GND)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4200 mm, 143.5581 mm): PTH pad 24 [Net-(J1-GND)] of U1
+    @(104.4200 mm, 146.0981 mm): PTH pad 23 [Net-(J1-GND)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.7750 mm, 109.4600 mm): PTH pad 3 [Net-(J1-GND)] of M1
+    @(104.4200 mm, 92.7581 mm): PTH pad 44 [Net-(J1-GND)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.7750 mm, 109.4600 mm): PTH pad 3 [Net-(J1-GND)] of M1
+    @(104.4200 mm, 143.5581 mm): PTH pad 24 [Net-(J1-GND)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5600 mm, 135.9381 mm): PTH pad 18 [Net-(M1-SCL)] of U1
+    @(108.7750 mm, 112.0000 mm): PTH pad 4 [Net-(M1-SCL)] of M1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.5600 mm, 133.3981 mm): PTH pad 17 [Net-(M1-SDA)] of U1
+    @(108.7750 mm, 114.5400 mm): PTH pad 5 [Net-(M1-SDA)] of M1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.5000 mm, 132.0000 mm): Pad 4 [Net-(J1-RX)] of J1 on F.Cu
+    @(81.5600 mm, 115.6181 mm): PTH pad 10 [Net-(J1-RX)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.5000 mm, 132.0000 mm): Pad 3 [Net-(J1-TX)] of J1 on F.Cu
+    @(81.5600 mm, 118.1581 mm): PTH pad 11 [Net-(J1-TX)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4200 mm, 97.8381 mm): PTH pad 42 [unconnected-(BZ1---Pad2)] of U1
+    @(114.0000 mm, 147.6100 mm): Pad 2 [unconnected-(BZ1---Pad2)] of BZ1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4200 mm, 95.2981 mm): PTH pad 43 [unconnected-(BZ1-+-Pad1)] of U1
+    @(110.7000 mm, 145.0700 mm): Pad 1 [unconnected-(BZ1-+-Pad1)] of BZ1 on F.Cu
+
+** Found 22 Footprint errors **
+[net_conflict]: Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(U1-GPIO18{slash}ADC2_CH7))
+    Local override; warning
+    @(81.5000 mm, 160.0000 mm): PTH pad 1 [Net-(C1-Pad1)] of C1
+[net_conflict]: Pad net (Net-(M1-VIN)) doesn't match net given by schematic (Net-(J3-Pin_1))
+    Local override; warning
+    @(84.0000 mm, 160.0000 mm): PTH pad 2 [Net-(M1-VIN)] of C1
+[missing_footprint]: Missing footprint D? (LED)
+    Local override; warning
+[net_conflict]: Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(U1-GPIO18{slash}ADC2_CH7))
+    Local override; warning
+    @(98.8100 mm, 158.9500 mm): PTH pad 2 [Net-(C1-Pad1)] of R1
+[net_conflict]: Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(U1-GPIO18{slash}ADC2_CH7))
+    Local override; warning
+    @(91.1900 mm, 163.0000 mm): PTH pad 1 [Net-(C1-Pad1)] of R2
+[net_conflict]: Pad net (Net-(M1-VIN)) doesn't match net given by schematic (Net-(J3-Pin_1))
+    Local override; warning
+    @(98.8100 mm, 163.0000 mm): PTH pad 2 [Net-(M1-VIN)] of R2
+[net_conflict]: Pad net (unconnected-(U1-GPIO41{slash}MTDI-Pad12)) doesn't match net given by schematic (Net-(U1-GPIO41{slash}MTDI))
+    Local override; warning
+    @(81.5600 mm, 120.6981 mm): PTH pad 12 [unconnected-(U1-GPIO41/MTDI-Pad12)] of U1
+[net_conflict]: Pad net (unconnected-(U1-GPIO42{slash}MTMS-Pad13)) doesn't match net given by schematic (Net-(U1-GPIO42{slash}MTMS))
+    Local override; warning
+    @(81.5600 mm, 123.2381 mm): PTH pad 13 [unconnected-(U1-GPIO42/MTMS-Pad13)] of U1
+[net_conflict]: Pad net (Net-(M1-VIN)) doesn't match net given by schematic (Net-(U1-GPIO18{slash}ADC2_CH7))
+    Local override; warning
+    @(104.4200 mm, 138.4781 mm): PTH pad 26 [Net-(M1-VIN)] of U1
+[net_conflict]: No pad found for pin 6 (Net-(J3-Pin_1)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 7 (Net-(U3-M1_A)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 8 (Net-(U3-M1_B)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 9 (Net-(U3-M1_C)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 16 (Net-(U3-M2_A)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 17 (Net-(U3-M2_B)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 18 (Net-(U3-M2_C)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 10 (Net-(U3-M3_A)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 11 (Net-(U3-M3_B)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 12 (Net-(U3-M3_C)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 13 (Net-(U3-M4_A)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 14 (Net-(U3-M4_B)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+[net_conflict]: No pad found for pin 15 (Net-(U3-M4_C)) in schematic
+    Local override; warning
+    @(75.0000 mm, 101.4600 mm): Footprint U3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
