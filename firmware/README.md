@@ -2,7 +2,7 @@
 
 ## Recorded build
 
-On 29 October an Ubuntu VM under VirtualBox was used to install the ArduPilot dependencies and compile ArduCopter using `sim_vehicle.py -v ArduCopter -j 2`. That command targets software-in-the-loop on the host. The AArch64 cross-compiler installed during the same session was for the original Raspberry Pi option. The repository’s first-hand account remains available in [Ubuntu Setup](../docs/Ubuntu%20Setup).
+On the 29th of October an Ubuntu VM under VirtualBox was used to install the ArduPilot dependencies and compile ArduCopter using `sim_vehicle.py -v ArduCopter -j 2`. That command targets software-in-the-loop on the host. The AArch64 cross-compiler installed during the same session was for the original Raspberry Pi option. The repository’s first-hand account remains available in [Ubuntu Setup](../docs/Ubuntu%20Setup).
 
 ## ESP32-S3 target
 
