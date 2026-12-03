@@ -1,0 +1,13 @@
+function,item_or_group,group_quantity,interface,planning_group_mass_g,mass_basis,baseline_group_cost_gbp,status,notes
+Controller,Waveshare ESP32-S3 DevKit,1,headers,10.1,estimated,10,selection sheet,N16R8 candidate. Confirm module marking.
+Motion and pressure,GY-91 with MPU-9250 and BMP280,1,I2C planned,6,upper estimate,6,selection sheet,Custom footprint and driver under review.
+Navigation,Foxeer M10Q 250 GPS and compass,1,UART and I2C,12,listed,0,department stock assumed,GBP 15 if purchased.
+Radio,RadioMaster RP1 ExpressLRS,1,UART / CRSF,2.2,estimated,0,department stock assumed,GBP 23 if purchased. XR1 was considered separately.
+Avionics regulator,RECOM R-78E5.0-1.0,1,pack to 5 V,2,estimated,4,selection sheet,1 A regulator. Verify footprint.
+Motor controller,Flywoo GOKU G45M 45 A four-in-one,1,4 control outputs,6.4,supplier specification,38,selection sheet,Supersedes HAKRC 15 A in costing sheet.
+Audible indicator,DFRobot DFR0032,1,module pinout to verify,3,earlier generic buzzer allowance,0,stock assumed in baseline; subsequent order confirmed,Baseline only. Actual module mass unmeasured.
+Battery monitor,R1 R2 C1,1,filtered divider to ADC intended,1,strict upper bound for group,0,lab stock assumed,Values unassigned in December source.
+Propulsion,Four F1404 motors and four 3-inch propellers,1,four sets,44,combined estimate,,project plan,F1404 2900 KV and HQProp T3x1.8x3 candidates.
+Battery,4S LiPo 450 mAh,1,battery input,50,estimated,0,stock assumed,Confirm actual pack before weighing.
+Airframe,Frame,1,mechanical,30,estimated,,project plan,Exclude any additional fittings unless weighed.
+Carrier and installation,PCB connectors leads solder mounting hardware and LEDs,1,mixed,,unmeasured,,partly ordered,See components.md. Include in as-built mass.

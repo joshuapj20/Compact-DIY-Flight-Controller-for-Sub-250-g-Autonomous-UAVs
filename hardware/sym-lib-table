@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "GY-91")(type "KiCad")(uri "${KIPRJMOD}/GY-91.kicad_sym")(options "")(descr ""))
+  (lib (name "DroneParts")(type "KiCad")(uri "${KIPRJMOD}/DroneParts.kicad_sym")(options "")(descr ""))
+)
